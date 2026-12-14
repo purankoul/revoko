@@ -15,6 +15,7 @@ REVOKOs creates destination-led hospitality assets where food, nature, design, c
 ## Brand Identity
 
 - Brand Name: REVOKOs
+- Registered Company: REVOKO PRIVATE LIMITED
 - Brand Signature: Slow Moments. Lasting Memories.
 - Logo: Approved gold botanical R monogram
 - Forest Green: #1E3A34
